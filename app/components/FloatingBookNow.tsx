@@ -1,6 +1,7 @@
 "use client";
 
 import { Button } from "@/app/ui/buttons/Button";
+import { LIMODROP_URLS } from "@/lib/config/limodrop";
 
 export default function FloatingBookNow({ locale }: { locale: string }) {
   return (
@@ -8,7 +9,7 @@ export default function FloatingBookNow({ locale }: { locale: string }) {
       <Button
         variant="primary"
         as="a"
-        href={`/${locale}/contact`}
+        href={LIMODROP_URLS.BOOKING_URL}
         className="shadow-lg"
       >
         Book Now

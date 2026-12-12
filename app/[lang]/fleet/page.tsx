@@ -1,4 +1,5 @@
 import { serverApi } from "@/lib/api/serverClient"
+import { LIMODROP_URLS } from "@/lib/config/limodrop"
 import { Locale } from "@/lib/i18n/types"
 import { FleetCard } from "@/app/ui/cards/FleetCard"
 import { getDictionary } from "@/app/i18n"
@@ -386,7 +387,7 @@ export default async function FleetPage({ params }: { params: { lang: Locale } }
         </p>
         <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
           <a
-            href="https://accounts.oregontowncar.com/"
+            href={LIMODROP_URLS.BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-6 py-3 bg-white text-[var(--primary)] font-semibold rounded-lg hover:bg-gray-100 transition-colors"

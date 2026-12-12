@@ -4,6 +4,7 @@ import { useState, useEffect } from "react"
 import { Button } from "../buttons/Button"
 import { SmartImage } from "@/app/components/SmartImage"
 import { theme } from "../theme"
+import { LIMODROP_URLS } from "@/lib/config/limodrop"
 
 type HeroSlide = {
   title: string
@@ -57,7 +58,7 @@ export function HeroSliderClient({ slides }: HeroSliderClientProps) {
           <Button
             variant="primary"
             as="a"
-            href={slide.ctaLink || "https://accounts.oregontowncar.com/"}
+            href={slide.ctaLink || LIMODROP_URLS.BOOKING_URL}
             className="w-full sm:w-auto"
           >
             {slide.cta}

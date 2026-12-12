@@ -1,5 +1,6 @@
 import { NavigationContext, NavigationLayout } from "./types"
 import { makeId, now } from "./utils"
+import { LIMODROP_URLS } from "@/lib/config/limodrop"
 
 export function navigationEngine(ctx: NavigationContext): NavigationLayout {
   const top = [
@@ -12,7 +13,7 @@ export function navigationEngine(ctx: NavigationContext): NavigationLayout {
   const bottom = [
     { label: "About", href: "/about" },
     { label: "Contact", href: "/contact" },
-    { label: "Book Now", href: "https://accounts.oregontowncar.com/" }
+    { label: "Book Now", href: LIMODROP_URLS.BOOKING_URL }
   ]
 
   return {

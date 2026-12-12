@@ -7,6 +7,7 @@ import LanguageSwitcher from "./LanguageSwitcher";
 import MobileMenu from "./MobileMenu";
 import { Button } from "@/app/ui/buttons/Button";
 import { Icons } from "./Icons";
+import { LIMODROP_URLS } from "@/lib/config/limodrop";
 
 interface NavigationProps {
   locale: string;
@@ -63,7 +64,7 @@ export default function Navigation({ locale, dict }: NavigationProps) {
           <Button
             variant="primary"
             as="a"
-            href="https://accounts.oregontowncar.com/"
+            href={LIMODROP_URLS.BOOKING_URL}
             className="!py-2 !px-4"
           >
             Book Now
@@ -71,10 +72,10 @@ export default function Navigation({ locale, dict }: NavigationProps) {
           <Button
             variant="ghost"
             as="a"
-            href="https://accounts.oregontowncar.com/"
+            href={LIMODROP_URLS.CUSTOMER_LOGIN_URL}
             className="!py-2 !px-4"
           >
-            Client Portal
+            Client Login
           </Button>
           <LanguageSwitcher currentLocale={locale} />
         </div>

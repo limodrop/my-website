@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
+import { LIMODROP_URLS } from '@/lib/config/limodrop';
 
 export const metadata: Metadata = {
   title: 'SMS Messaging Policy | Oregon Town Car',
@@ -135,7 +136,7 @@ export default function SMSPolicyPage({ params }: { params: { lang: string } }) 
               If you change your mobile phone number, please update your account information to ensure you continue to receive important trip notifications. You can update your number by:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-[var(--textMuted)] mt-4">
-              <li>Logging into your account at <a href="https://accounts.oregontowncar.com" target="_blank" rel="noopener noreferrer" className="text-[var(--primary)] hover:underline">accounts.oregontowncar.com</a></li>
+              <li>Logging into your account at <a href={LIMODROP_URLS.CUSTOMER_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--primary)] hover:underline">the Oregon Town Car customer portal</a></li>
               <li>Calling us at <a href="tel:5033537755" className="text-[var(--primary)] hover:underline">(503) 353-7755</a></li>
               <li>Emailing <a href="mailto:hello@oregontowncar.com" className="text-[var(--primary)] hover:underline">hello@oregontowncar.com</a></li>
             </ul>

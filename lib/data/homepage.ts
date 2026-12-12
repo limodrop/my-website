@@ -1,3 +1,5 @@
+import { LIMODROP_URLS } from "@/lib/config/limodrop"
+
 export async function getHomepageData() {
   return {
     heroSlides: [
@@ -6,14 +8,14 @@ export async function getHomepageData() {
         subtitle: "Airport, corporate, wine tours, and special events",
         image: "https://images.unsplash.com/photo-1563720223185-11003d516935?w=1920&q=85",
         cta: "Book Now",
-        ctaLink: "https://accounts.oregontowncar.com/"
+        ctaLink: LIMODROP_URLS.BOOKING_URL
       },
       {
         title: "On-Time Airport Transportation",
         subtitle: "Professional drivers with flight tracking",
         image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=1920&q=85",
         cta: "Reserve Your Ride",
-        ctaLink: "https://accounts.oregontowncar.com/"
+        ctaLink: LIMODROP_URLS.BOOKING_URL
       },
       {
         title: "Luxury Wine Tours",

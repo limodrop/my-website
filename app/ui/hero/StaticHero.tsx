@@ -5,6 +5,7 @@ import { Button } from "@/app/ui/buttons/Button";
 import { SmartImage } from "@/app/components/SmartImage";
 import { Icons } from "@/app/components/Icons";
 import { QuoteModal } from "@/app/components/QuoteModal";
+import { LIMODROP_URLS } from "@/lib/config/limodrop";
 
 export function StaticHero() {
   const [quoteModalOpen, setQuoteModalOpen] = useState(false);
@@ -34,7 +35,7 @@ export function StaticHero() {
                 <Button
                   variant="primary"
                   as="a"
-                  href="https://accounts.oregontowncar.com/"
+                  href={LIMODROP_URLS.BOOKING_URL}
                   className="w-auto !px-10 !py-4 text-base sm:text-lg font-semibold"
                 >
                   Book Now

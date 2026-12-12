@@ -4,6 +4,7 @@ import { QuoteForm } from "@/app/components/QuoteForm";
 import { Button } from "@/app/ui/buttons/Button";
 import { LocalServiceArea } from "@/app/components/sections/LocalServiceArea";
 import { ReviewCTA } from "@/app/components/sections/ReviewCTA";
+import { LIMODROP_URLS } from "@/lib/config/limodrop";
 
 export default async function ContactPage({ params }: { params: { lang: Locale } }) {
   const locale = params.lang;
@@ -61,7 +62,7 @@ export default async function ContactPage({ params }: { params: { lang: Locale }
         <Button
           variant="primary"
           as="a"
-          href="https://accounts.oregontowncar.com/"
+          href={LIMODROP_URLS.BOOKING_URL}
           className="bg-white text-blue-700 hover:bg-white/90 !px-8 !py-3.5 text-base sm:text-lg !font-semibold shadow-md mb-3"
         >
           Book Now

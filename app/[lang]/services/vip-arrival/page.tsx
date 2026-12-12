@@ -5,6 +5,7 @@ import { Button } from "@/app/ui/buttons/Button";
 import { Icons } from "@/app/components/Icons";
 import { SmartImage } from "@/app/components/SmartImage";
 import { COMPANY_PHONE } from "@/lib/config/constants";
+import { LIMODROP_URLS } from "@/lib/config/limodrop";
 
 export async function generateMetadata({ params }: { params: { lang: Locale } }) {
   const locale = params.lang;
@@ -269,7 +270,7 @@ export default async function VIPArrivalPage({ params }: { params: { lang: Local
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a
-                href="https://accounts.oregontowncar.com/"
+                href={LIMODROP_URLS.BOOKING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3 text-base sm:text-lg bg-white text-[var(--text)] font-semibold rounded-lg hover:bg-white/90 transition-colors"

@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { Icons } from "./Icons";
+import { LIMODROP_URLS } from "@/lib/config/limodrop";
 
 export default function MobileMenu({ locale, dict }: { locale: string; dict: any }) {
   const [open, setOpen] = useState(false);
@@ -143,7 +144,7 @@ export default function MobileMenu({ locale, dict }: { locale: string; dict: any
           {/* CTA */}
           <div className="pt-4 space-y-3">
             <a
-              href="https://accounts.oregontowncar.com/"
+              href={LIMODROP_URLS.BOOKING_URL}
               className="
                 block w-full px-4 py-3 rounded-lg text-center
                 bg-[var(--primary)] text-white font-semibold
@@ -155,7 +156,7 @@ export default function MobileMenu({ locale, dict }: { locale: string; dict: any
               Book Now
             </a>
             <a
-              href="https://accounts.oregontowncar.com/"
+              href={LIMODROP_URLS.CUSTOMER_LOGIN_URL}
               className="
                 block w-full px-4 py-3 rounded-lg text-center
                 border border-[var(--border)] text-[var(--text)] font-semibold
@@ -164,7 +165,7 @@ export default function MobileMenu({ locale, dict }: { locale: string; dict: any
               "
               onClick={() => setOpen(false)}
             >
-              Client Portal
+              Client Login
             </a>
           </div>
         </div>

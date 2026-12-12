@@ -1,6 +1,7 @@
 "use client";
 
 import { Icons } from "@/app/components/Icons";
+import { LIMODROP_URLS } from "@/lib/config/limodrop";
 
 interface AboutCTAProps {
   locale: string;
@@ -22,7 +23,7 @@ export function AboutCTA({ locale }: AboutCTAProps) {
       </p>
       <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
         <a
-          href="https://accounts.oregontowncar.com/"
+          href={LIMODROP_URLS.BOOKING_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="

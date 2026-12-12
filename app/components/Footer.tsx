@@ -5,6 +5,7 @@ import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { Icons } from "./Icons";
 import { QuoteButton } from "./QuoteButton";
+import { LIMODROP_URLS } from "@/lib/config/limodrop";
 
 interface FooterProps {
   locale: string;
@@ -73,7 +74,7 @@ export default function Footer({ locale, dict }: FooterProps) {
             </div>
             <div className="flex flex-col sm:flex-row gap-3 shrink-0">
               <a
-                href="https://accounts.oregontowncar.com/"
+                href={LIMODROP_URLS.BOOKING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center px-6 py-2.5 bg-[var(--primary)] text-white font-semibold rounded-lg hover:bg-[var(--primary)]/90 transition-colors text-sm"
@@ -87,6 +88,22 @@ export default function Footer({ locale, dict }: FooterProps) {
 
         {/* MOBILE: Accordion Layout */}
         <div className="md:hidden space-y-0 mb-8">
+          <FooterSection title="Customer Services" isMobile>
+            <ul className="space-y-2.5 text-sm">
+              <li><a href={LIMODROP_URLS.BOOKING_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--textMuted)] hover:text-[var(--primary)] block py-1 transition-colors">Book Now</a></li>
+              <li><a href={LIMODROP_URLS.CUSTOMER_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--textMuted)] hover:text-[var(--primary)] block py-1 transition-colors">Client Login</a></li>
+              <li><QuoteButton variant="primary" className="!px-0 !py-1 !bg-transparent !text-[var(--textMuted)] hover:!text-[var(--primary)] text-sm">Request a Quote</QuoteButton></li>
+              <li><Link href={`/${locale}/contact`} className="text-[var(--textMuted)] hover:text-[var(--primary)] block py-1 transition-colors">Contact Us</Link></li>
+            </ul>
+          </FooterSection>
+
+          <FooterSection title="Partner Access" isMobile>
+            <ul className="space-y-2.5 text-sm">
+              <li><a href={LIMODROP_URLS.DRIVER_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--textMuted)] hover:text-[var(--primary)] flex items-center gap-2 py-1 transition-colors"><Icons.car className="w-4 h-4" />Driver Login</a></li>
+              <li><a href={LIMODROP_URLS.AFFILIATE_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--textMuted)] hover:text-[var(--primary)] flex items-center gap-2 py-1 transition-colors"><Icons.handshake className="w-4 h-4" />Affiliate Login</a></li>
+            </ul>
+          </FooterSection>
+
           <FooterSection title="Quick Links" isMobile>
             <ul className="space-y-2.5 text-sm">
               <li>
@@ -345,6 +362,22 @@ export default function Footer({ locale, dict }: FooterProps) {
 
         {/* DESKTOP: Grid Layout */}
         <div className="hidden md:grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 lg:gap-10 mb-12">
+          <FooterSection title="Customer Services">
+            <ul className="space-y-2.5 text-sm">
+              <li><a href={LIMODROP_URLS.BOOKING_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--textMuted)] hover:underline hover:text-[var(--primary)] transition-colors">Book Now</a></li>
+              <li><a href={LIMODROP_URLS.CUSTOMER_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--textMuted)] hover:underline hover:text-[var(--primary)] transition-colors">Client Login</a></li>
+              <li><QuoteButton variant="primary" className="!px-0 !py-0 !bg-transparent !text-[var(--textMuted)] hover:!text-[var(--primary)] text-sm">Request a Quote</QuoteButton></li>
+              <li><Link href={`/${locale}/contact`} className="text-[var(--textMuted)] hover:underline hover:text-[var(--primary)] transition-colors">Contact Us</Link></li>
+            </ul>
+          </FooterSection>
+
+          <FooterSection title="Partner Access">
+            <ul className="space-y-2.5 text-sm">
+              <li><a href={LIMODROP_URLS.DRIVER_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--textMuted)] hover:underline hover:text-[var(--primary)] flex items-center gap-2 transition-colors"><Icons.car className="w-4 h-4" />Driver Login</a></li>
+              <li><a href={LIMODROP_URLS.AFFILIATE_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--textMuted)] hover:underline hover:text-[var(--primary)] flex items-center gap-2 transition-colors"><Icons.handshake className="w-4 h-4" />Affiliate Login</a></li>
+            </ul>
+          </FooterSection>
+
           <FooterSection title="Quick Links">
             <ul className="space-y-2.5 text-sm">
               <li>

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Button } from "@/app/ui/buttons/Button";
 import { Icons } from "@/app/components/Icons";
 import { QuoteModal } from "@/app/components/QuoteModal";
+import { LIMODROP_URLS } from "@/lib/config/limodrop";
 
 export function PrimaryCTA() {
   const [quoteModalOpen, setQuoteModalOpen] = useState(false);
@@ -24,7 +25,7 @@ export function PrimaryCTA() {
               <Button
                 variant="primary"
                 as="a"
-                href="https://accounts.oregontowncar.com/"
+                href={LIMODROP_URLS.BOOKING_URL}
                 className="w-full sm:w-auto bg-white text-blue-700 hover:bg-white/90 !px-8 !py-3.5 text-base sm:text-lg !font-semibold shadow-md"
               >
                 Book Now

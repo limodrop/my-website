@@ -47,6 +47,7 @@ import {
   Wine,
   DollarSign,
   MessageCircle,
+  Handshake,
 } from "lucide-react";
 
 /**
@@ -93,6 +94,7 @@ export const Icons = {
   language: Languages,
   phone: Phone,
   messageCircle: MessageCircle,
+  handshake: Handshake,
 
   // Time & Scheduling
   time: Clock,

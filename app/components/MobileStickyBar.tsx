@@ -1,6 +1,7 @@
 "use client";
 
 import { Button } from "@/app/ui/buttons/Button";
+import { LIMODROP_URLS } from "@/lib/config/limodrop";
 import { Icons } from "@/app/components/Icons";
 
 export function MobileStickyBar() {
@@ -10,7 +11,7 @@ export function MobileStickyBar() {
         <Button
           variant="primary"
           as="a"
-          href="https://accounts.oregontowncar.com/"
+          href={LIMODROP_URLS.BOOKING_URL}
           className="flex-[2] justify-center gap-2 !font-semibold"
         >
           <span>Book Now</span>
