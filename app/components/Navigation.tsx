@@ -23,6 +23,7 @@ export default function Navigation({ locale, dict }: NavigationProps) {
     { href: "", label: dict.nav.home },
     { href: "services", label: dict.nav.services },
     { href: "fleet", label: dict.nav.fleet },
+    { href: "faq", label: dict.nav.faq },
     { href: "contact", label: dict.nav.contact },
   ];
 

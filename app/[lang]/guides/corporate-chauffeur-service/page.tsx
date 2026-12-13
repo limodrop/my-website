@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function CorporateChauffeurGuidePage() {
+export default function CorporateChauffeurGuidePage({ params }: { params: { lang: string } }) {
   const schemaData = buildLocalBusinessSchema();
   const articleSchema = buildArticleSchema({
     title: 'The Corporate Chauffeur Service Guide',
@@ -404,7 +404,7 @@ export default function CorporateChauffeurGuidePage() {
             </section>
 
             {/* FAQs */}
-            <ContextualFAQ faqs={faqs} title="Corporate Chauffeur Service FAQs" />
+            <ContextualFAQ faqs={faqs} title="Corporate Chauffeur Service FAQs" locale={params.lang} />
 
             {/* Related Links */}
             <div className="bg-white rounded-lg border border-slate-200 p-8 mt-12">

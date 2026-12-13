@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function AirportTransportationGuidePage() {
+export default function AirportTransportationGuidePage({ params }: { params: { lang: string } }) {
   const schemaData = buildLocalBusinessSchema();
   const articleSchema = buildArticleSchema({
     title: 'The Complete Airport Transportation Guide',
@@ -331,7 +331,7 @@ export default function AirportTransportationGuidePage() {
             </section>
 
             {/* FAQs */}
-            <ContextualFAQ faqs={faqs} title="Airport Transportation FAQs" />
+            <ContextualFAQ faqs={faqs} title="Airport Transportation FAQs" locale={params.lang} />
 
             {/* Related Links */}
             <div className="bg-white rounded-lg border border-slate-200 p-8 mt-12">

@@ -8,6 +8,7 @@ export default {
     worldwide: "全球",
     about: "关于我们",
     contact: "联系我们",
+    faq: "常见问题",
   },
   footer: {
     globalMessage: "全球服务 — 覆盖美国50个州和13个国家。",

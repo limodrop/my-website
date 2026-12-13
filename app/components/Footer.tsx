@@ -94,6 +94,7 @@ export default function Footer({ locale, dict }: FooterProps) {
               <li><a href={LIMODROP_URLS.CUSTOMER_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--textMuted)] hover:text-[var(--primary)] block py-1 transition-colors">Client Login</a></li>
               <li><QuoteButton variant="primary" className="!px-0 !py-1 !bg-transparent !text-[var(--textMuted)] hover:!text-[var(--primary)] text-sm">Request a Quote</QuoteButton></li>
               <li><Link href={`/${locale}/contact`} className="text-[var(--textMuted)] hover:text-[var(--primary)] block py-1 transition-colors">Contact Us</Link></li>
+              <li><Link href={`/${locale}/faq`} className="text-[var(--textMuted)] hover:text-[var(--primary)] block py-1 transition-colors">{dict.nav.faq}</Link></li>
             </ul>
           </FooterSection>
 
@@ -368,6 +369,7 @@ export default function Footer({ locale, dict }: FooterProps) {
               <li><a href={LIMODROP_URLS.CUSTOMER_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--textMuted)] hover:underline hover:text-[var(--primary)] transition-colors">Client Login</a></li>
               <li><QuoteButton variant="primary" className="!px-0 !py-0 !bg-transparent !text-[var(--textMuted)] hover:!text-[var(--primary)] text-sm">Request a Quote</QuoteButton></li>
               <li><Link href={`/${locale}/contact`} className="text-[var(--textMuted)] hover:underline hover:text-[var(--primary)] transition-colors">Contact Us</Link></li>
+              <li><Link href={`/${locale}/faq`} className="text-[var(--textMuted)] hover:underline hover:text-[var(--primary)] transition-colors">{dict.nav.faq}</Link></li>
             </ul>
           </FooterSection>
 

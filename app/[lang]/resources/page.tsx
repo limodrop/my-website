@@ -71,7 +71,7 @@ const articles = [
   },
 ];
 
-export default function ResourcesPage() {
+export default function ResourcesPage({ params }: { params: { lang: string } }) {
   const localBusinessSchema = buildLocalBusinessSchema();
 
   return (
@@ -146,7 +146,7 @@ export default function ResourcesPage() {
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
               <Link
-                href="/en/faq"
+                href={`/${params.lang}/faq`}
                 className="p-6 rounded-lg border border-border bg-background hover:border-primary hover:shadow-md transition-all text-center"
               >
                 <h3 className="text-lg font-semibold mb-2">FAQs</h3>

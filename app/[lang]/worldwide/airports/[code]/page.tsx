@@ -235,6 +235,7 @@ export default function WorldwideAirportPage({ params }: Props) {
       <ContextualFAQ 
         faqs={airportFAQs}
         title={`${airport.code} Airport Transportation FAQs`}
+        locale={params.lang}
       />
 
       {/* Related Links */}

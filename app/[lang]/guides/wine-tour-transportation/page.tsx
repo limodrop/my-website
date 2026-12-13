@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function WineTourTransportationGuidePage() {
+export default function WineTourTransportationGuidePage({ params }: { params: { lang: string } }) {
   const schemaData = buildLocalBusinessSchema();
   const articleSchema = buildArticleSchema({
     title: 'The Wine Tour Transportation Guide',
@@ -423,7 +423,7 @@ export default function WineTourTransportationGuidePage() {
             </section>
 
             {/* FAQs */}
-            <ContextualFAQ faqs={faqs} title="Wine Tour FAQs" />
+            <ContextualFAQ faqs={faqs} title="Wine Tour FAQs" locale={params.lang} />
 
             {/* Related Links */}
             <div className="bg-white rounded-lg border border-slate-200 p-8 mt-12">

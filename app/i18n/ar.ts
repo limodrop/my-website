@@ -8,6 +8,7 @@ export default {
     worldwide: "عالمي",
     about: "من نحن",
     contact: "اتصل بنا",
+    faq: "الأسئلة الشائعة",
   },
   footer: {
     globalMessage: "خدمة عالمية — 50 ولاية أمريكية و13 دولة.",

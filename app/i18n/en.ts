@@ -8,6 +8,7 @@ export default {
     worldwide: "Worldwide",
     about: "About",
     contact: "Contact",
+    faq: "Frequently Asked Questions",
   },
   footer: {
     globalMessage: "Serving clients worldwide — 50 U.S. states + 13 countries.",

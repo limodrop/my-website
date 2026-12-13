@@ -9,9 +9,10 @@ interface ContextualFAQProps {
   faqs: FAQItem[];
   title?: string;
   showMoreLink?: boolean;
+  locale: string;
 }
 
-export function ContextualFAQ({ faqs, title = 'Frequently Asked Questions', showMoreLink = true }: ContextualFAQProps) {
+export function ContextualFAQ({ faqs, title = 'Frequently Asked Questions', showMoreLink = true, locale }: ContextualFAQProps) {
   return (
     <div className="bg-surface border-y border-border">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
@@ -32,7 +33,7 @@ export function ContextualFAQ({ faqs, title = 'Frequently Asked Questions', show
           {showMoreLink && (
             <div className="mt-8 text-center">
               <Link
-                href="/en/faq"
+                href={`/${locale}/faq`}
                 className="text-primary hover:underline font-medium"
               >
                 View All FAQs →

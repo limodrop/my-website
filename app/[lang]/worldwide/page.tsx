@@ -27,7 +27,7 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default async function WorldwidePage() {
+export default async function WorldwidePage({ params }: { params: { lang: string } }) {
   const relatedLinks = getRelatedLinksForWorldwide();
   const localBusinessSchema = buildLocalBusinessSchema();
   const serviceSchema = buildWorldwideServiceSchema();
@@ -214,7 +214,7 @@ export default async function WorldwidePage() {
       <WorldwideCTA />
 
       {/* FAQs */}
-      <ContextualFAQ faqs={worldwideFAQs} />
+      <ContextualFAQ faqs={worldwideFAQs} locale={params.lang} />
 
       {/* Related Links */}
       <RelatedLinks
