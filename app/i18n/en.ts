@@ -72,4 +72,16 @@ export default {
       booking: { title: "Effortless Booking", steps: ["Choose Service", "Select Vehicle", "Confirm Instantly"], cta: "Book Your Ride" },
     },
   },
+  homepageWhyChoose: {
+    heading: "Why Choose Oregon Town Car",
+    subtitle: "Exceptional service. Uncompromising standards.",
+    benefits: {
+      licensed: { title: "Licensed & Insured", description: "All chauffeurs are fully licensed, commercially insured, and thoroughly background-checked" },
+      pricing: { title: "Fixed Pricing", description: "Transparent quotes with no surge pricing or hidden fees" },
+      flightTracking: { title: "Flight Tracking", description: "Real-time monitoring with automatic pickup adjustments for delays" },
+      fleet: { title: "Premium Fleet", description: "Late-model luxury sedans and SUVs, immaculately maintained" },
+      network: { title: "Worldwide Network", description: "Seamless service in 64+ cities across 13 countries" },
+      support: { title: "24/7 Support", description: "Round-the-clock customer service for reservations and assistance" },
+    },
+  },
 }

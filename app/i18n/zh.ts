@@ -77,6 +77,18 @@ export default {
       booking: { title: "\u8f7b\u677e\u9884\u8ba2", steps: ["\u9009\u62e9\u670d\u52a1", "\u9009\u62e9\u8f66\u8f86", "\u7acb\u5373\u786e\u8ba4"], cta: "\u9884\u8ba2\u60a8\u7684\u884c\u7a0b" },
     },
   },
+  homepageWhyChoose: {
+    heading: "为什么选择俄勒冈城轿车",
+    subtitle: "卓越服务，始终坚持高标准。",
+    benefits: {
+      licensed: { title: "持证并投保", description: "所有司机均持有完整执照、商业保险，并通过全面背景审查" },
+      pricing: { title: "固定价格", description: "报价透明，无高峰加价或隐藏费用" },
+      flightTracking: { title: "航班跟踪", description: "实时监控航班，并在延误时自动调整接送安排" },
+      fleet: { title: "高级车队", description: "近期豪华轿车和SUV，维护一丝不苟" },
+      network: { title: "全球网络", description: "服务覆盖13个国家的64多个城市" },
+      support: { title: "全天候支持", description: "全天候客户服务，协助预订和出行需求" },
+    },
+  },
   switcher: {
     label: "语言",
   },

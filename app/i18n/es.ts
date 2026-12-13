@@ -72,4 +72,16 @@ export default {
       booking: { title: "Reserva sencilla", steps: ["Elija el servicio", "Seleccione el vehículo", "Confirme al instante"], cta: "Reserve su viaje" },
     },
   },
+  homepageWhyChoose: {
+    heading: "Por qué elegir Oregon Town Car",
+    subtitle: "Servicio excepcional. Estándares inquebrantables.",
+    benefits: {
+      licensed: { title: "Con licencia y asegurados", description: "Todos los chóferes tienen licencia, seguro comercial y una verificación exhaustiva de antecedentes" },
+      pricing: { title: "Precios fijos", description: "Cotizaciones transparentes sin precios dinámicos ni cargos ocultos" },
+      flightTracking: { title: "Seguimiento de vuelos", description: "Monitoreo en tiempo real con ajustes automáticos de recogida por retrasos" },
+      fleet: { title: "Flota premium", description: "Sedanes y SUV de lujo recientes, mantenidos impecablemente" },
+      network: { title: "Red internacional", description: "Servicio sin interrupciones en más de 64 ciudades de 13 países" },
+      support: { title: "Asistencia 24/7", description: "Atención al cliente las 24 horas para reservas y asistencia" },
+    },
+  },
 }

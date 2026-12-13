@@ -28,7 +28,7 @@ export default async function LangHome({
       
       <FleetPreview locale={locale} />
       
-      <WhyChooseUs />
+      <WhyChooseUs labels={dict.homepageWhyChoose} />
       
       <SocialProof />
       
