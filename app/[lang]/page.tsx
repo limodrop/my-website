@@ -34,7 +34,7 @@ export default async function LangHome({
       
       <HomepageFAQs locale={locale} labels={dict.homepageFaq} />
       
-      <LocalServiceArea />
+      <LocalServiceArea locale={locale} variant="homepage" />
       
       <MobileStickyBar />
     </>
