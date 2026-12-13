@@ -60,7 +60,7 @@ export default function MobileMenu({ locale, dict }: { locale: string; dict: any
     { href: "", label: dict.nav.home },
     { href: "services", label: dict.nav.services },
     { href: "fleet", label: dict.nav.fleet },
-    { href: "faq", label: dict.nav.faq },
+    { href: "faq", label: dict.nav.faqShort },
     { href: "cities", label: dict.nav.cities },
     { href: "contact", label: dict.nav.contact },
     { href: "about", label: dict.nav.about },

@@ -9,6 +9,7 @@ export default {
     about: "من نحن",
     contact: "اتصل بنا",
     faq: "الأسئلة الشائعة",
+    faqShort: "الأسئلة",
   },
   footer: {
     globalMessage: "خدمة عالمية — 50 ولاية أمريكية و13 دولة.",
