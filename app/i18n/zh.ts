@@ -89,6 +89,13 @@ export default {
       support: { title: "全天候支持", description: "全天候客户服务，协助预订和出行需求" },
     },
   },
+  homepageSocialProof: {
+    heading: "深受商务旅客与本地客户信赖",
+    subtitle: "非凡旅程，留下持久印象。",
+    rides: "已完成行程",
+    rating: "平均评分",
+    categories: { "Corporate Client": "企业客户", "Frequent Traveler": "常旅客" },
+  },
   switcher: {
     label: "语言",
   },

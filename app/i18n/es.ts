@@ -84,4 +84,11 @@ export default {
       support: { title: "Asistencia 24/7", description: "Atención al cliente las 24 horas para reservas y asistencia" },
     },
   },
+  homepageSocialProof: {
+    heading: "La confianza de viajeros de negocios y residentes",
+    subtitle: "Viajes excepcionales. Impresiones duraderas.",
+    rides: "Viajes completados",
+    rating: "Calificación promedio",
+    categories: { "Corporate Client": "Cliente corporativo", "Frequent Traveler": "Viajero frecuente" },
+  },
 }

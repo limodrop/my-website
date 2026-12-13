@@ -89,6 +89,13 @@ export default {
       support: { title: "دعم على مدار الساعة", description: "خدمة عملاء متاحة طوال اليوم للحجوزات والمساعدة" },
     },
   },
+  homepageSocialProof: {
+    heading: "موثوق به من مسافري الأعمال والسكان المحليين",
+    subtitle: "رحلات استثنائية. انطباعات تدوم.",
+    rides: "رحلة مكتملة",
+    rating: "متوسط التقييم",
+    categories: { "Corporate Client": "عميل من الشركات", "Frequent Traveler": "مسافر دائم" },
+  },
   switcher: {
     label: "اللغة",
   },

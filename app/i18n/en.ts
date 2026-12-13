@@ -84,4 +84,11 @@ export default {
       support: { title: "24/7 Support", description: "Round-the-clock customer service for reservations and assistance" },
     },
   },
+  homepageSocialProof: {
+    heading: "Trusted by Business Travelers & Locals",
+    subtitle: "Exceptional journeys. Lasting impressions.",
+    rides: "Rides Completed",
+    rating: "Average Rating",
+    categories: { "Corporate Client": "Corporate Client", "Frequent Traveler": "Frequent Traveler" },
+  },
 }

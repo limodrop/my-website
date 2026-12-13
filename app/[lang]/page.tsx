@@ -30,7 +30,7 @@ export default async function LangHome({
       
       <WhyChooseUs labels={dict.homepageWhyChoose} />
       
-      <SocialProof />
+      <SocialProof labels={dict.homepageSocialProof} />
       
       <HomepageFAQs locale={locale} labels={dict.homepageFaq} />
       

@@ -84,4 +84,11 @@ export default {
       support: { title: "Assistance 24 h/24, 7 j/7", description: "Service client disponible en permanence pour les réservations et l'assistance" },
     },
   },
+  homepageSocialProof: {
+    heading: "La confiance des voyageurs d'affaires et des habitants",
+    subtitle: "Des trajets exceptionnels. Des impressions durables.",
+    rides: "Trajets effectués",
+    rating: "Note moyenne",
+    categories: { "Corporate Client": "Client professionnel", "Frequent Traveler": "Voyageur fréquent" },
+  },
 }
