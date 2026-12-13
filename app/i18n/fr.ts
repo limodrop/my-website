@@ -15,4 +15,27 @@ export default {
   switcher: {
     label: "Langue",
   },
+  faq: {
+    searchPlaceholder: "Rechercher des questions et réponses",
+    clearSearch: "Effacer la recherche",
+    questionCount: "question",
+    questionsCount: "questions",
+    searchResults: "Résultats de recherche",
+    noResults: "Aucune question correspondante trouvée",
+    noResultsHint: "Essayez un autre terme ou effacez la recherche.",
+    expandQuestion: "Développer la question",
+    collapseQuestion: "Réduire la question",
+    stillHaveQuestions: "Vous avez encore des questions ?",
+    assistance: "Notre équipe est toujours heureuse de vous aider.",
+    contactUs: "Nous contacter",
+    bookNow: "Réserver maintenant",
+    categories: {
+      booking: "Réservation et paiements",
+      airport: "Transport aéroportuaire",
+      chauffeur: "Services de chauffeur",
+      worldwide: "Services internationaux",
+      vehicles: "Véhicules et équipements",
+      policies: "Annulations et politiques",
+    },
+  },
 }
