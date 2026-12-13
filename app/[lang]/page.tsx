@@ -32,7 +32,7 @@ export default async function LangHome({
       
       <SocialProof />
       
-      <HomepageFAQs locale={locale} />
+      <HomepageFAQs locale={locale} labels={dict.homepageFaq} />
       
       <LocalServiceArea />
       

@@ -38,4 +38,12 @@ export default {
       policies: "Cancellations & Policies",
     },
   },
+  homepageFaq: {
+    intro: "Common questions about our Portland chauffeur service, booking process, and fleet.",
+    moreQuestions: "Have more questions? We're here to help.",
+    contactUs: "Contact Us",
+    viewAllFaqs: "View All FAQs",
+    expandQuestion: "Expand question",
+    collapseQuestion: "Collapse question",
+  },
 }

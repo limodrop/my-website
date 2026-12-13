@@ -38,4 +38,12 @@ export default {
       policies: "Annulations et politiques",
     },
   },
+  homepageFaq: {
+    intro: "Questions fréquentes sur notre service de chauffeur à Portland, le processus de réservation et notre flotte.",
+    moreQuestions: "Vous avez d'autres questions ? Nous sommes là pour vous aider.",
+    contactUs: "Nous contacter",
+    viewAllFaqs: "Voir toutes les FAQ",
+    expandQuestion: "Développer la question",
+    collapseQuestion: "Réduire la question",
+  },
 }

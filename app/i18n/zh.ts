@@ -35,6 +35,22 @@ export default {
       policies: "\u53d6\u6d88\u4e0e\u653f\u7b56",
     },
   },
+  homepageFaqLegacy: {
+    intro: "å…³äºŽæ³¢ç‰¹å…°å¾·å¸æœºæœåŠ¡ã€é¢„è®¢æµç¨‹å’Œè½¦é˜Ÿçš„å¸¸è§é—®é¢˜ã€‚",
+    moreQuestions: "è¿˜æœ‰é—®é¢˜å—ï¼Ÿæˆ‘ä»¬éšæ—¶ä¸ºæ‚¨æä¾›å¸®åŠ©ã€‚",
+    contactUs: "è”ç³»æˆ‘ä»¬",
+    viewAllFaqs: "æŸ¥çœ‹å…¨éƒ¨é—®ç­”",
+    expandQuestion: "å±•å¼€é—®é¢˜",
+    collapseQuestion: "æ”¶èµ·é—®é¢˜",
+  },
+  homepageFaq: {
+    intro: "\u5173\u4e8e\u6ce2\u7279\u5170\u5fb7\u53f8\u673a\u670d\u52a1\u3001\u9884\u8ba2\u6d41\u7a0b\u548c\u8f66\u961f\u7684\u5e38\u89c1\u95ee\u9898\u3002",
+    moreQuestions: "\u8fd8\u6709\u95ee\u9898\u5417\uff1f\u6211\u4eec\u968f\u65f6\u4e3a\u60a8\u63d0\u4f9b\u5e2e\u52a9\u3002",
+    contactUs: "\u8054\u7cfb\u6211\u4eec",
+    viewAllFaqs: "\u67e5\u770b\u5168\u90e8\u95ee\u7b54",
+    expandQuestion: "\u5c55\u5f00\u95ee\u9898",
+    collapseQuestion: "\u6536\u8d77\u95ee\u9898",
+  },
   switcher: {
     label: "语言",
   },

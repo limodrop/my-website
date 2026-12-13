@@ -1,5 +1,9 @@
+"use client";
+
+import { useState } from 'react';
 import { Locale } from '@/lib/i18n/types';
 import Link from 'next/link';
+import { Icons } from '@/app/components/Icons';
 
 interface FAQItem {
   question: string;
@@ -8,6 +12,14 @@ interface FAQItem {
 
 interface HomepageFAQsProps {
   locale: Locale;
+  labels: {
+    intro: string;
+    moreQuestions: string;
+    contactUs: string;
+    viewAllFaqs: string;
+    expandQuestion: string;
+    collapseQuestion: string;
+  };
 }
 
 const faqs: FAQItem[] = [
@@ -45,7 +57,9 @@ const faqs: FAQItem[] = [
   },
 ];
 
-export function HomepageFAQs({ locale }: HomepageFAQsProps) {
+export function HomepageFAQs({ locale, labels }: HomepageFAQsProps) {
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -60,43 +74,44 @@ export function HomepageFAQs({ locale }: HomepageFAQsProps) {
   };
 
   return (
-    <section className="py-16 bg-[var(--surface)]">
+    <section dir={locale === 'ar' ? 'rtl' : 'ltr'} className="bg-[var(--surface)] py-12 sm:py-16">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-[var(--text)] mb-4">
+          <div className="mb-8 text-center">
+            <h2 className="mb-3 text-3xl font-bold text-[var(--text)]">
               Frequently Asked Questions
             </h2>
-            <p className="text-lg text-[var(--textMuted)]">
-              Common questions about our Portland chauffeur service, booking process, and fleet.
-            </p>
+            <p className="text-base text-[var(--textMuted)]">{labels.intro}</p>
           </div>
 
-          <div className="space-y-6">
+          <div className="space-y-3">
             {faqs.map((faq, index) => (
-              <div 
-                key={index}
-                className="bg-[var(--background)] border border-[var(--border)] rounded-lg p-6"
-              >
-                <h3 className="text-lg font-semibold text-[var(--text)] mb-3">
-                  {faq.question}
-                </h3>
-                <p className="text-[var(--textMuted)] leading-relaxed">
+              <div key={index} className="overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--background)]">
+                <button
+                  type="button"
+                  onClick={() => setOpenIndex((current) => current === index ? null : index)}
+                  aria-expanded={openIndex === index}
+                  aria-controls={`homepage-faq-answer-${index}`}
+                  aria-label={openIndex === index ? labels.collapseQuestion : labels.expandQuestion}
+                  className="flex min-h-[52px] w-full items-center justify-between gap-4 px-4 py-3 text-start font-semibold text-[var(--text)] transition hover:bg-[var(--surface)] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--primary)] sm:px-5"
+                >
+                  <span>{faq.question}</span>
+                  {openIndex === index ? <Icons.minus aria-hidden="true" className="h-5 w-5 shrink-0 text-[var(--primary)]" /> : <Icons.plus aria-hidden="true" className="h-5 w-5 shrink-0 text-[var(--primary)]" />}
+                </button>
+                <div id={`homepage-faq-answer-${index}`} hidden={openIndex !== index} className="border-t border-[var(--border)] px-4 pb-4 pt-3 text-sm leading-7 text-[var(--textMuted)] sm:px-5">
                   {faq.answer}
-                </p>
+                </div>
               </div>
             ))}
           </div>
 
-          <div className="mt-10 text-center">
-            <p className="text-[var(--textMuted)] mb-4">
-              Have more questions? We're here to help.
-            </p>
-            <Link
-              href={`/${locale}/contact`}
-              className="inline-block bg-[var(--primary)] text-white px-8 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition-all"
-            >
-              Contact Us
+          <div className="mt-8 flex flex-col items-center gap-3 text-center sm:flex-row sm:justify-center">
+            <p className="text-sm text-[var(--textMuted)]">{labels.moreQuestions}</p>
+            <Link href={`/${locale}/contact`} className="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-[var(--border)] px-5 py-2.5 font-semibold text-[var(--text)] transition hover:bg-[var(--background)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)] focus:ring-offset-2">
+              {labels.contactUs}
+            </Link>
+            <Link href={`/${locale}/faq`} className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-[var(--primary)] px-5 py-2.5 font-semibold text-white transition hover:bg-[var(--primaryHover)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)] focus:ring-offset-2">
+              {labels.viewAllFaqs}
             </Link>
           </div>
         </div>

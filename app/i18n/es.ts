@@ -38,4 +38,12 @@ export default {
       policies: "Cancelaciones y políticas",
     },
   },
+  homepageFaq: {
+    intro: "Preguntas frecuentes sobre nuestro servicio de chófer en Portland, el proceso de reserva y la flota.",
+    moreQuestions: "¿Tienes más preguntas? Estamos aquí para ayudarte.",
+    contactUs: "Contáctanos",
+    viewAllFaqs: "Ver todas las preguntas",
+    expandQuestion: "Expandir pregunta",
+    collapseQuestion: "Contraer pregunta",
+  },
 }
