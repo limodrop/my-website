@@ -46,6 +46,9 @@ export default {
     collapseQuestion: "æ”¶èµ·é—®é¢˜",
   },
   homepageFaq: {
+    subtitle: "\u5728\u4e0b\u4e00\u6b21\u65c5\u7a0b\u524d\uff0c\u4e86\u89e3\u60a8\u9700\u77e5\u7684\u4e00\u5207\u3002",
+    assistanceHeading: "还有疑问吗？",
+    assistanceSubtitle: "我们的团队很乐意随时为您提供帮助。",
     intro: "\u5173\u4e8e\u6ce2\u7279\u5170\u5fb7\u53f8\u673a\u670d\u52a1\u3001\u9884\u8ba2\u6d41\u7a0b\u548c\u8f66\u961f\u7684\u5e38\u89c1\u95ee\u9898\u3002",
     moreQuestions: "\u8fd8\u6709\u95ee\u9898\u5417\uff1f\u6211\u4eec\u968f\u65f6\u4e3a\u60a8\u63d0\u4f9b\u5e2e\u52a9\u3002",
     contactUs: "\u8054\u7cfb\u6211\u4eec",

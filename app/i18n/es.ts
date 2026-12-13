@@ -41,6 +41,9 @@ export default {
     },
   },
   homepageFaq: {
+    subtitle: "Todo lo que necesita saber antes de su próximo viaje.",
+    assistanceHeading: "¿Aún tiene preguntas?",
+    assistanceSubtitle: "Nuestro equipo siempre estará encantado de ayudarle.",
     intro: "Preguntas frecuentes sobre nuestro servicio de chófer en Portland, el proceso de reserva y la flota.",
     moreQuestions: "¿Tienes más preguntas? Estamos aquí para ayudarte.",
     contactUs: "Contáctanos",

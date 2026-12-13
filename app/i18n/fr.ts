@@ -41,6 +41,9 @@ export default {
     },
   },
   homepageFaq: {
+    subtitle: "Tout ce que vous devez savoir avant votre prochain trajet.",
+    assistanceHeading: "Vous avez encore des questions ?",
+    assistanceSubtitle: "Notre équipe est toujours heureuse de vous aider.",
     intro: "Questions fréquentes sur notre service de chauffeur à Portland, le processus de réservation et notre flotte.",
     moreQuestions: "Vous avez d'autres questions ? Nous sommes là pour vous aider.",
     contactUs: "Nous contacter",

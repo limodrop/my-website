@@ -14,6 +14,9 @@ interface HomepageFAQsProps {
   locale: Locale;
   labels: {
     intro: string;
+    subtitle: string;
+    assistanceHeading: string;
+    assistanceSubtitle: string;
     moreQuestions: string;
     contactUs: string;
     viewAllFaqs: string;
@@ -74,45 +77,57 @@ export function HomepageFAQs({ locale, labels }: HomepageFAQsProps) {
   };
 
   return (
-    <section dir={locale === 'ar' ? 'rtl' : 'ltr'} className="bg-[var(--surface)] py-12 sm:py-16">
+    <section dir={locale === 'ar' ? 'rtl' : 'ltr'} className="border-y border-[var(--border)] bg-[#F7F6F2] py-10 sm:py-14">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
-          <div className="mb-8 text-center">
-            <h2 className="mb-3 text-3xl font-bold text-[var(--text)]">
+          <div className="mb-7 text-center">
+            <div className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-[#101F30]">
+              <Icons.messageCircle className="h-5 w-5 text-[#D2BB91]" aria-hidden="true" />
+            </div>
+            <h2 className="mb-2 text-2xl font-semibold tracking-tight text-[#101F30] sm:text-3xl">
               Frequently Asked Questions
             </h2>
-            <p className="text-base text-[var(--textMuted)]">{labels.intro}</p>
+            <p className="text-sm text-[var(--textMuted)] sm:text-base">{labels.subtitle}</p>
+            <div className="mt-4 flex items-center justify-center gap-3" aria-hidden="true">
+              <span className="h-px w-12 bg-[#D2BB91]" /><span className="h-1.5 w-1.5 rounded-full bg-[#D2BB91]" /><span className="h-px w-12 bg-[#D2BB91]" />
+            </div>
           </div>
 
-          <div className="space-y-3">
+          <div className="space-y-2">
             {faqs.map((faq, index) => (
-              <div key={index} className="overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--background)]">
+              <div key={index} className={`overflow-hidden rounded-lg border bg-white shadow-sm transition-colors ${openIndex === index ? 'border-[#D2BB91]' : 'border-[#E7DED0] hover:border-[#D2BB91]'}`}>
                 <button
                   type="button"
                   onClick={() => setOpenIndex((current) => current === index ? null : index)}
                   aria-expanded={openIndex === index}
                   aria-controls={`homepage-faq-answer-${index}`}
                   aria-label={openIndex === index ? labels.collapseQuestion : labels.expandQuestion}
-                  className="flex min-h-[52px] w-full items-center justify-between gap-4 px-4 py-3 text-start font-semibold text-[var(--text)] transition hover:bg-[var(--surface)] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--primary)] sm:px-5"
+                  className="flex min-h-[52px] w-full items-center justify-between gap-3 px-3 py-3 text-start font-semibold text-[#101F30] transition hover:bg-[#FCFBF8] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[#20558A] sm:px-4"
                 >
-                  <span>{faq.question}</span>
-                  {openIndex === index ? <Icons.minus aria-hidden="true" className="h-5 w-5 shrink-0 text-[var(--primary)]" /> : <Icons.plus aria-hidden="true" className="h-5 w-5 shrink-0 text-[var(--primary)]" />}
+                  <span className="flex min-w-0 items-center gap-3"><span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#101F30] text-xs font-semibold text-[#D2BB91]">{String(index + 1).padStart(2, '0')}</span><span>{faq.question}</span></span>
+                  {openIndex === index ? <Icons.minus aria-hidden="true" className="h-5 w-5 shrink-0 text-[#D2BB91]" /> : <Icons.plus aria-hidden="true" className="h-5 w-5 shrink-0 text-[#D2BB91]" />}
                 </button>
-                <div id={`homepage-faq-answer-${index}`} hidden={openIndex !== index} className="border-t border-[var(--border)] px-4 pb-4 pt-3 text-sm leading-7 text-[var(--textMuted)] sm:px-5">
+                <div id={`homepage-faq-answer-${index}`} hidden={openIndex !== index} className="border-t border-[#E7DED0] px-4 pb-4 pt-3 text-sm leading-7 text-[var(--textMuted)] sm:px-5">
                   {faq.answer}
                 </div>
               </div>
             ))}
           </div>
 
-          <div className="mt-8 flex flex-col items-center gap-3 text-center sm:flex-row sm:justify-center">
-            <p className="text-sm text-[var(--textMuted)]">{labels.moreQuestions}</p>
-            <Link href={`/${locale}/contact`} className="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-[var(--border)] px-5 py-2.5 font-semibold text-[var(--text)] transition hover:bg-[var(--background)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)] focus:ring-offset-2">
+          <div className="mt-7 flex flex-col items-center gap-3 rounded-xl border border-[#E7DED0] bg-white p-5 text-center sm:flex-row sm:justify-between sm:px-6">
+            <div className="flex items-center gap-3 text-start">
+              <Icons.messageCircle className="h-6 w-6 shrink-0 text-[#D2BB91]" aria-hidden="true" />
+              <div><p className="font-semibold text-[#101F30]">{labels.assistanceHeading}</p><p className="text-sm text-[var(--textMuted)]">{labels.assistanceSubtitle}</p></div>
+            </div>
+            <div className="flex w-full flex-col gap-2 sm:w-auto sm:flex-row">
+            <Link href={`/${locale}/contact`} className="inline-flex min-h-[42px] items-center justify-center rounded-md border border-[#20558A] px-4 py-2 text-sm font-semibold text-[#20558A] transition hover:bg-[#F7F6F2] focus:outline-none focus:ring-2 focus:ring-[#20558A] focus:ring-offset-2">
               {labels.contactUs}
             </Link>
-            <Link href={`/${locale}/faq`} className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-[var(--primary)] px-5 py-2.5 font-semibold text-white transition hover:bg-[var(--primaryHover)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)] focus:ring-offset-2">
+            <Link href={`/${locale}/faq`} className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#101F30] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#20558A] focus:outline-none focus:ring-2 focus:ring-[#20558A] focus:ring-offset-2">
               {labels.viewAllFaqs}
+              <Icons.arrow className="ms-2 h-4 w-4 text-[#D2BB91]" aria-hidden="true" />
             </Link>
+            </div>
           </div>
         </div>
       </div>
