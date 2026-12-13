@@ -11,8 +11,8 @@ export function FleetPreview({ locale }: FleetPreviewProps) {
     {
       name: "Luxury Sedan",
       image: "/images/fleet/sedan.jpg",
-      passengers: "3 passengers",
-      luggage: "3 large bags",
+      passengers: "2 passengers",
+      luggage: "2 large bags",
       slug: "luxury-sedan"
     },
     {

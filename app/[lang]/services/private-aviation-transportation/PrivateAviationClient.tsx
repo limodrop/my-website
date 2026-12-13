@@ -71,7 +71,7 @@ export default function PrivateAviationClient() {
         <div className="flex flex-col sm:flex-row gap-6 justify-center items-stretch max-w-4xl mx-auto">
           <Link href="/en/fleet/luxury-sedan" className="flex-1 bg-[var(--surface)] border border-[var(--border)] rounded-lg p-6 text-center hover:shadow-lg transition">
             <h3 className="text-xl font-semibold text-[var(--text)] mb-2">Luxury Sedan</h3>
-            <p className="text-[var(--textMuted)]">Premium comfort for up to 3 passengers</p>
+            <p className="text-[var(--textMuted)]">Premium comfort for up to 2 passengers</p>
           </Link>
           <Link href="/en/fleet/black-suv" className="flex-1 bg-[var(--surface)] border border-[var(--border)] rounded-lg p-6 text-center hover:shadow-lg transition">
             <h3 className="text-xl font-semibold text-[var(--text)] mb-2">Black SUV</h3>

@@ -60,7 +60,7 @@ function FAQSchema() {
         "name": "What types of vehicles are available for hourly service?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We offer luxury sedans for 1-3 passengers, SUVs for 4-6 passengers, and executive vans for larger groups. All vehicles are late-model, immaculately maintained, and equipped with premium amenities."
+        "text": "We offer luxury sedans for 1-2 passengers, SUVs for 4-6 passengers, and executive vans for larger groups. All vehicles are late-model, immaculately maintained, and equipped with premium amenities."
         }
       },
       {
@@ -490,7 +490,7 @@ export default function HourlyChauffeurPage({
                   What types of vehicles are available for hourly service?
                 </h3>
                 <p className="text-[var(--textMuted)]">
-                  We offer luxury sedans for 1-3 passengers, SUVs for 4-6 passengers, and executive vans for larger 
+                  We offer luxury sedans for 1-2 passengers, SUVs for 4-6 passengers, and executive vans for larger
                   groups. All vehicles are late-model, immaculately maintained, and equipped with premium amenities.
                 </p>
               </div>

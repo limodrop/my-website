@@ -3,7 +3,7 @@ export async function GET(_: Request, { params }: { params: { slug: string } }) 
     "luxury-sedan": {
       id: 1,
       name: "Luxury Sedan",
-      seats: 3,
+      seats: 2,
       description: "Comfortable and stylish sedan for airport and corporate travel.",
       image: "/images/fleet/sedan.jpg"
     },

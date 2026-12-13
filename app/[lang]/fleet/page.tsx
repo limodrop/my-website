@@ -99,7 +99,7 @@ export default async function FleetPage({ params }: { params: { lang: Locale } }
         "name": "What vehicles are included in your luxury fleet?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our luxury fleet includes executive sedans (Mercedes-Benz S-Class, BMW 7-Series), black SUVs (Cadillac Escalade, Chevrolet Suburban), executive vans (Mercedes-Benz Sprinter), and mini coaches for larger groups. All vehicles are late-model, meticulously maintained, and equipped with premium amenities for your comfort."
+          "text": "Our luxury fleet includes executive sedans (Black Cadillac XTS), black SUVs (Cadillac Escalade, Chevrolet Suburban), executive vans (Mercedes-Benz Sprinter), and mini coaches for larger groups. All vehicles are late-model, meticulously maintained, and equipped with premium amenities for your comfort."
         }
       },
       {
@@ -107,7 +107,7 @@ export default async function FleetPage({ params }: { params: { lang: Locale } }
         "name": "How many passengers fit in each vehicle?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our luxury sedans accommodate up to 3 passengers comfortably, black SUVs seat up to 6 passengers with luggage space, executive vans hold 10-14 passengers with luggage, and mini coaches can transport groups of 20-30 passengers. We help you select the right vehicle based on your group size and luggage requirements."
+          "text": "Our luxury sedans accommodate up to 2 passengers comfortably with 2 large bags, black SUVs seat up to 6 passengers with luggage space, executive vans hold 10-14 passengers with luggage, and mini coaches can transport groups of 20-30 passengers. We help you select the right vehicle based on your group size and luggage requirements."
         }
       },
       {
@@ -194,7 +194,7 @@ export default async function FleetPage({ params }: { params: { lang: Locale } }
               <div>
                 <h3 className="font-semibold text-[var(--text)] mb-2">Luxury Sedan</h3>
                 <p className="text-sm text-[var(--textMuted)]">
-                  Perfect for solo travelers, executives, and business professionals. Ideal for airport transfers, corporate meetings, and point-to-point service. Seats up to 3 passengers.
+                  Perfect for solo travelers, executives, and business professionals. Ideal for airport transfers, corporate meetings, and point-to-point service. Seats up to 2 passengers with 2 large bags.
                 </p>
               </div>
             </div>
@@ -323,7 +323,7 @@ export default async function FleetPage({ params }: { params: { lang: Locale } }
               </svg>
             </summary>
             <p className="mt-4 text-sm text-[var(--textMuted)]">
-              Our luxury fleet includes executive sedans (Mercedes-Benz S-Class, BMW 7-Series), black SUVs (Cadillac Escalade, Chevrolet Suburban), executive vans (Mercedes-Benz Sprinter), and mini coaches for larger groups. All vehicles are late-model, meticulously maintained, and equipped with premium amenities for your comfort.
+              Our luxury fleet includes executive sedans (Black Cadillac XTS), black SUVs (Cadillac Escalade, Chevrolet Suburban), executive vans (Mercedes-Benz Sprinter), and mini coaches for larger groups. All vehicles are late-model, meticulously maintained, and equipped with premium amenities for your comfort.
             </p>
           </details>
 
@@ -335,7 +335,7 @@ export default async function FleetPage({ params }: { params: { lang: Locale } }
               </svg>
             </summary>
             <p className="mt-4 text-sm text-[var(--textMuted)]">
-              Our luxury sedans accommodate up to 3 passengers comfortably, black SUVs seat up to 6 passengers with luggage space, executive vans hold 10-14 passengers with luggage, and mini coaches can transport groups of 20-30 passengers. We help you select the right vehicle based on your group size and luggage requirements.
+              Our luxury sedans accommodate up to 2 passengers comfortably with 2 large bags, black SUVs seat up to 6 passengers with luggage space, executive vans hold 10-14 passengers with luggage, and mini coaches can transport groups of 20-30 passengers. We help you select the right vehicle based on your group size and luggage requirements.
             </p>
           </details>
 

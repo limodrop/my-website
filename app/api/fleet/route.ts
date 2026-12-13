@@ -4,7 +4,7 @@ export async function GET() {
       id: 1,
       name: "Luxury Sedan",
       slug: "luxury-sedan",
-      seats: 3,
+      seats: 2,
       image: "/images/fleet/sedan.jpg",
       description: "Comfortable and stylish sedan for airport and corporate travel."
     },

@@ -3,7 +3,7 @@ import { FleetVehicleContent } from "@/app/components/fleet/FleetVehicleTemplate
 export const fleetVehicleContent: Record<string, FleetVehicleContent> = {
   "luxury-sedan": {
     name: "Luxury Sedan",
-    subtitle: "Executive comfort for airport & corporate travel",
+    subtitle: "Black Cadillac XTS comfort for airport & corporate travel",
     passengers: 2,
     luggage: "2 large bags",
     recommendedFor: ["Airport", "Corporate", "Executive Travel"],

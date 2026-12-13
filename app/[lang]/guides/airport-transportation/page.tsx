@@ -205,7 +205,7 @@ export default function AirportTransportationGuidePage({ params }: { params: { l
               <div className="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-6">
                 <ul className="space-y-3 text-slate-700">
                   <li>
-                    <strong>Luxury Sedans:</strong> Ideal for 1-3 passengers with standard luggage (2-3 large bags + carry-ons)
+                    <strong>Luxury Sedans:</strong> Ideal for 1-2 passengers with 2 large bags plus carry-ons
                   </li>
                   <li>
                     <strong>Executive SUVs:</strong> Perfect for families or groups with extra cargo (4-5 large bags + equipment)

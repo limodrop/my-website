@@ -3,8 +3,8 @@ export async function getFleet() {
     {
       slug: "luxury-sedan",
       name: "Luxury Sedan",
-      make: "Mercedes-Benz",
-      model: "S-Class",
+      make: "Cadillac",
+      model: "XTS",
       year: 2024,
       capacity: 2,
       luggage: 2,

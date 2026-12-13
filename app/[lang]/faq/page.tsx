@@ -69,9 +69,9 @@ export default async function FAQPage({ params }: { params: { lang: string } }) 
       name: faq.categories.vehicles,
       icon: "fleet",
       faqs: [
-        { question: "What types of vehicles are available?", answer: "Our fleet includes luxury sedans (Mercedes S-Class, BMW 7-Series), executive SUVs (Cadillac Escalade, Lincoln Navigator), and sprinter vans for larger groups. All vehicles are late-model (3 years old or newer), immaculately maintained, and equipped with premium amenities." },
+        { question: "What types of vehicles are available?", answer: "Our fleet includes the black Cadillac XTS luxury sedan, executive SUVs (Cadillac Escalade, Lincoln Navigator), and sprinter vans for larger groups. All vehicles are late-model (3 years old or newer), immaculately maintained, and equipped with premium amenities." },
         { question: "Do vehicles have Wi-Fi and phone chargers?", answer: "Yes. All vehicles include complimentary Wi-Fi, USB and wireless phone chargers, bottled water, and climate control. Executive sedans and SUVs also offer premium sound systems and privacy partitions upon request." },
-        { question: "How many passengers fit in each vehicle type?", answer: "Sedans comfortably seat 3 passengers with luggage. SUVs seat 5-6 passengers with luggage. Sprinter vans accommodate 8-10 passengers or equivalent cargo. For large groups, we can coordinate multiple vehicles departing simultaneously." },
+        { question: "How many passengers fit in each vehicle type?", answer: "The Cadillac XTS sedan comfortably seats 2 passengers with 2 large bags. SUVs seat 5-6 passengers with luggage. Sprinter vans accommodate 8-10 passengers or equivalent cargo. For large groups, we can coordinate multiple vehicles departing simultaneously." },
         { question: "Are vehicles wheelchair accessible?", answer: "We can arrange wheelchair-accessible vehicles with advance notice. Please specify accessibility needs when booking so we can provide the appropriate vehicle and ensure a smooth experience." },
       ],
     },
