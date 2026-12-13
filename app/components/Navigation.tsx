@@ -38,7 +38,7 @@ export default function Navigation({ locale, dict }: NavigationProps) {
   return (
     <nav
       className={`
-        sticky top-0 z-50 w-full py-[var(--space-header)] header-animate
+        sticky top-0 z-50 w-full py-3 header-animate
         ${scrolled ? "header-scrolled shadow-md" : "shadow-sm"}
       `}
     >
@@ -52,12 +52,12 @@ export default function Navigation({ locale, dict }: NavigationProps) {
         </Link>
 
         {/* DESKTOP NAV */}
-        <div className="hidden md:flex items-center gap-6">
+        <div className="hidden md:flex items-center gap-5 lg:gap-6">
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={`/${locale}/${item.href}`}
-              className="text-[var(--text)] hover:text-[var(--primary)] transition font-medium"
+            className="text-sm font-medium text-[#101F30] transition hover:text-[#20558A] focus:outline-none focus:ring-2 focus:ring-[#20558A] focus:ring-offset-2"
             >
               {item.label}
             </Link>
@@ -66,7 +66,7 @@ export default function Navigation({ locale, dict }: NavigationProps) {
             variant="primary"
             as="a"
             href={LIMODROP_URLS.BOOKING_URL}
-            className="!py-2 !px-4"
+            className="!rounded-md !bg-[#101F30] !px-4 !py-2 text-sm !font-semibold !text-white hover:!bg-[#20558A]"
           >
             Book Now
           </Button>
@@ -74,7 +74,7 @@ export default function Navigation({ locale, dict }: NavigationProps) {
             variant="ghost"
             as="a"
             href={LIMODROP_URLS.CUSTOMER_LOGIN_URL}
-            className="!py-2 !px-4"
+            className="!rounded-md !border !border-[#20558A] !px-4 !py-2 text-sm !font-semibold !text-[#20558A] hover:!bg-[#F7F6F2]"
           >
             Client Login
           </Button>

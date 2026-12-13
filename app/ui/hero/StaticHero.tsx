@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { Button } from "@/app/ui/buttons/Button";
 import { SmartImage } from "@/app/components/SmartImage";
 import { Icons } from "@/app/components/Icons";
 import { QuoteModal } from "@/app/components/QuoteModal";
@@ -12,52 +11,50 @@ export function StaticHero() {
 
   return (
     <>
-      <section className="w-full mb-10 sm:mb-[var(--space-section)]">
+      <section className="w-full mb-6 sm:mb-10">
         {/* Framed Hero Container */}
-        <div className="bg-white rounded-xl sm:rounded-2xl shadow-sm border border-[var(--border)] overflow-hidden max-w-7xl mx-auto">
+        <div className="bg-white rounded-xl sm:rounded-2xl shadow-sm border border-[#E7DED0] overflow-hidden max-w-7xl mx-auto">
           
           {/* Mobile: Stacked Layout | Desktop: 2-Column Grid */}
           <div className="lg:grid lg:grid-cols-2 lg:gap-0">
             
             {/* Left Column - Text Content */}
-            <div className="px-6 sm:px-10 lg:px-12 pt-8 sm:pt-12 pb-6 sm:pb-8 lg:py-12 flex flex-col justify-center">
+            <div className="px-5 sm:px-8 lg:px-10 pt-6 sm:pt-8 pb-5 sm:pb-6 lg:py-8 flex flex-col justify-center bg-[#F7F6F2]">
+              <div className="mb-3 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#20558A]">
+                <span className="h-px w-8 bg-[#D2BB91]" aria-hidden="true" />
+                <span>Private chauffeur service</span>
+              </div>
               <h1 className="text-3xl sm:text-4xl lg:text-4xl font-bold text-[var(--text)] mb-2 sm:mb-3 leading-tight">
                 Luxury Chauffeur Service<br />
                 in Portland, Oregon
               </h1>
               
-              <p className="text-base sm:text-lg lg:text-xl text-[var(--textMuted)] leading-relaxed mb-6 lg:mb-8">
+              <p className="text-base sm:text-lg lg:text-xl text-[var(--textMuted)] leading-relaxed mb-4 lg:mb-5">
                 Premium airport transfers, corporate travel, and private chauffeur service
               </p>
 
-              {/* CTAs - Hidden on mobile, visible on desktop */}
-              <div className="hidden sm:flex flex-row gap-4 mb-6 lg:mb-8">
-                <Button
-                  variant="primary"
-                  as="a"
-                  href={LIMODROP_URLS.BOOKING_URL}
-                  className="w-auto !px-10 !py-4 text-base sm:text-lg font-semibold"
-                >
-                  Book Now
-                </Button>
-                <button
-                  onClick={() => setQuoteModalOpen(true)}
-                  className="
-                    w-auto
-                    inline-flex items-center justify-center gap-2
-                    text-[var(--primary)] hover:text-[var(--primaryHover)]
-                    font-medium text-base sm:text-lg
-                    transition-colors
-                    px-4 py-2
-                  "
-                >
-                  <span>Get a Quote</span>
-                  <Icons.arrow className="w-4 h-4" />
+              <div className="mb-4 overflow-hidden rounded-xl border border-[#E7DED0] bg-white shadow-sm">
+                <iframe
+                  src={LIMODROP_URLS.BOOKING_URL}
+                  title="Oregon Town Car luxury booking"
+                  className="block h-[720px] min-h-[680px] w-full border-0 sm:h-[760px]"
+                  loading="eager"
+                  allow="payment; clipboard-write"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                />
+                <div className="border-t border-[#E7DED0] px-4 py-2 text-center text-xs text-[var(--textMuted)]">
+                  <a href={LIMODROP_URLS.BOOKING_URL} className="font-semibold text-[#20558A] underline underline-offset-2 hover:text-[#101F30] focus:outline-none focus:ring-2 focus:ring-[#20558A]">Open the booking portal directly</a>
+                </div>
+              </div>
+
+              <div className="mb-4 flex flex-wrap gap-3">
+                <button onClick={() => setQuoteModalOpen(true)} className="inline-flex items-center gap-2 rounded-md border border-[#20558A] px-4 py-2 text-sm font-semibold text-[#20558A] transition-colors hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#20558A] focus:ring-offset-2">
+                  <span>Get a Quote</span><Icons.arrow className="h-4 w-4" aria-hidden="true" />
                 </button>
               </div>
 
               {/* Trust Indicators */}
-              <div className="flex flex-wrap items-center gap-4 sm:gap-5 text-xs sm:text-sm text-[var(--textMuted)] mb-4">
+              <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-xs sm:text-sm text-[var(--textMuted)] mb-3">
                 <div className="flex items-center gap-1.5">
                   <Icons.checkCircle className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[var(--primary)]" />
                   <span>Instant confirmation</span>
