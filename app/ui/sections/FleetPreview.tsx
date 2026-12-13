@@ -1,123 +1,60 @@
 import { SmartImage } from "@/app/components/SmartImage";
-import { Button } from "@/app/ui/buttons/Button";
 import { Icons } from "@/app/components/Icons";
 
 interface FleetPreviewProps {
   locale: string;
+  labels: any;
 }
 
-export function FleetPreview({ locale }: FleetPreviewProps) {
+export function FleetPreview({ locale, labels }: FleetPreviewProps) {
   const vehicles = [
-    {
-      name: "Luxury Sedan",
-      image: "/images/fleet/sedan.jpg",
-      passengers: "2 passengers",
-      luggage: "2 large bags",
-      slug: "luxury-sedan"
-    },
-    {
-      name: "Black SUV",
-      image: "/images/fleet/suv.jpg",
-      passengers: "6 passengers",
-      luggage: "6 large bags",
-      slug: "black-suv"
-    },
-    {
-      name: "Executive Van",
-      image: "/images/fleet/van.jpg",
-      passengers: "14 passengers",
-      luggage: "10 large bags",
-      slug: "executive-van"
-    },
-    {
-      name: "Mini Coach",
-      image: "/images/fleet/mini-coach.jpg",
-      passengers: "20–30 passengers",
-      luggage: "20+ large bags",
-      slug: "mini-coach"
-    }
+    { name: "Luxury Sedan", image: "/images/fleet/sedan.jpg", passengers: "2 passengers", luggage: "2 large bags", slug: "luxury-sedan" },
+    { name: "Black SUV", image: "/images/fleet/suv.jpg", passengers: "6 passengers", luggage: "6 large bags", slug: "black-suv" },
+    { name: "Executive Van", image: "/images/fleet/van.jpg", passengers: "14 passengers", luggage: "10 large bags", slug: "executive-van" },
+    { name: "Mini Coach", image: "/images/fleet/mini-coach.jpg", passengers: "20–30 passengers", luggage: "20+ large bags", slug: "mini-coach" },
   ];
 
   return (
-    <section className="py-10 sm:py-16 bg-gray-50">
-      <div className="text-center mb-8 sm:mb-12">
-        <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[var(--text)] mb-3">
-          Our Fleet
-        </h2>
-        <p className="text-sm sm:text-base lg:text-lg text-[var(--textMuted)] max-w-2xl mx-auto">
-          Choose from our selection of immaculate, late-model vehicles
-        </p>
-      </div>
+    <section dir={locale === "ar" ? "rtl" : "ltr"} className="border-y border-[var(--border)] bg-[#F7F6F2] py-10 sm:py-14">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="mb-7 text-center sm:mb-9">
+          <div className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-[#101F30]">
+            <Icons.fleet className="h-5 w-5 text-[#D2BB91]" aria-hidden="true" />
+          </div>
+          <h2 className="text-2xl font-semibold tracking-tight text-[#101F30] sm:text-3xl lg:text-4xl">{labels.heading}</h2>
+          <p className="mx-auto mt-2 max-w-2xl text-sm text-[var(--textMuted)] sm:text-base lg:text-lg">{labels.subtitle}</p>
+          <div className="mt-4 flex items-center justify-center gap-3" aria-hidden="true">
+            <span className="h-px w-12 bg-[#D2BB91]" /><span className="h-1.5 w-1.5 rounded-full bg-[#D2BB91]" /><span className="h-px w-12 bg-[#D2BB91]" />
+          </div>
+        </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        {vehicles.map((vehicle, index) => (
-          <a
-            key={index}
-            href={`/${locale}/fleet/${vehicle.slug}`}
-            className="
-              rounded-lg overflow-hidden
-              bg-white
-              border border-[var(--border)]
-              shadow-sm flex flex-col
-              transition-all duration-200
-              hover:-translate-y-1 hover:shadow-md hover:border-[var(--primary)]
-              relative
-              group
-            "
-          >
-            {/* Most Popular Badge for Black SUV */}
-            {index === 1 && (
-              <div className="absolute top-4 right-4 z-10 bg-[var(--primary)] text-white text-xs font-semibold px-3 py-1 rounded-full">
-                Most Popular
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+          {vehicles.map((vehicle, index) => (
+            <a key={vehicle.slug} href={`/${locale}/fleet/${vehicle.slug}`} className="group relative flex h-full flex-col overflow-hidden rounded-xl border border-[#E7DED0] bg-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-[#D2BB91] hover:shadow-md focus:outline-none focus:ring-2 focus:ring-[#20558A] focus:ring-offset-2">
+              {index === 1 && <div className="absolute end-3 top-3 z-10 rounded-full bg-[#101F30] px-3 py-1 text-xs font-semibold text-[#D2BB91]">{labels.mostPopular}</div>}
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#FCFBF8]">
+                <SmartImage src={vehicle.image} alt={vehicle.name} className="absolute inset-0 h-full w-full object-contain object-center transition-transform duration-300 group-hover:scale-[1.02]" />
               </div>
-            )}
-            
-            {/* 16:9 Image Container */}
-            <div className="relative w-full aspect-[16/9] overflow-hidden bg-gray-100">
-              <SmartImage
-                src={vehicle.image}
-                alt={vehicle.name}
-                className="absolute inset-0 w-full h-full object-cover object-center"
-              />
-              {/* Subtle overlay for consistency */}
-              <div className="absolute inset-0 bg-black/5"></div>
-            </div>
-
-            <div className="p-5 flex flex-col gap-4 flex-1">
-              <h3 className="text-lg sm:text-xl font-semibold text-[var(--text)]">
-                {vehicle.name}
-              </h3>
-
-              <div className="flex flex-col gap-2 text-xs sm:text-sm text-[var(--textMuted)]">
-                <div className="flex items-center gap-2">
-                  <Icons.user className="w-4 h-4 text-[var(--primary)]" />
-                  <span>{vehicle.passengers}</span>
+              <div className="h-px w-full bg-[#D2BB91]" aria-hidden="true" />
+              <div className="flex flex-1 flex-col gap-4 p-5">
+                <h3 className="text-lg font-semibold text-[#101F30] sm:text-xl">{vehicle.name}</h3>
+                <div className="flex flex-col gap-2 text-sm text-[var(--textMuted)]">
+                  <div className="flex items-center gap-2"><Icons.user className="h-4 w-4 text-[#D2BB91]" aria-hidden="true" /><span>{vehicle.passengers}</span></div>
+                  <div className="flex items-center gap-2"><Icons.briefcase className="h-4 w-4 text-[#D2BB91]" aria-hidden="true" /><span>{vehicle.luggage}</span></div>
                 </div>
-                <div className="flex items-center gap-2">
-                  <Icons.briefcase className="w-4 h-4 text-[var(--primary)]" />
-                  <span>{vehicle.luggage}</span>
+                <div className="mt-auto flex items-center gap-1 text-sm font-semibold text-[#20558A] transition-colors group-hover:text-[#101F30]">
+                  <span>{labels.viewDetails}</span><Icons.arrow className="h-4 w-4 transition-transform group-hover:translate-x-0.5 rtl:rotate-180" aria-hidden="true" />
                 </div>
               </div>
+            </a>
+          ))}
+        </div>
 
-              <div className="mt-auto text-sm text-[var(--primary)] group-hover:text-[var(--primaryHover)] flex items-center gap-1 font-medium">
-                <span>View Details</span>
-                <Icons.arrow className="w-3 h-3" />
-              </div>
-            </div>
+        <div className="mt-7 text-center">
+          <a href={`/${locale}/fleet`} className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-[#101F30] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#20558A] focus:outline-none focus:ring-2 focus:ring-[#20558A] focus:ring-offset-2">
+            <span>{labels.exploreAll}</span><Icons.arrow className="ms-2 h-4 w-4 text-[#D2BB91] rtl:rotate-180" aria-hidden="true" />
           </a>
-        ))}
-      </div>
-
-      <div className="text-center mt-8">
-        <Button
-          variant="ghost"
-          as="a"
-          href={`/${locale}/fleet`}
-          className="gap-2"
-        >
-          <span>View Full Fleet</span>
-          <Icons.arrow className="w-4 h-4" />
-        </Button>
+        </div>
       </div>
     </section>
   );

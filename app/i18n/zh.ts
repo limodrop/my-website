@@ -99,6 +99,7 @@ export default {
     rating: "平均评分",
     categories: { "Corporate Client": "企业客户", "Frequent Traveler": "常旅客" },
   },
+  homepageFleet: { heading: "我们的车队", subtitle: "卓越车辆，尽享舒适。", mostPopular: "最受欢迎", viewDetails: "查看详情", exploreAll: "探索我们的车队" },
   switcher: {
     label: "语言",
   },

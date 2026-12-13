@@ -26,7 +26,7 @@ export default async function LangHome({
       
       <EnhancedServices locale={locale} labels={dict.homepageServices} />
       
-      <FleetPreview locale={locale} />
+      <FleetPreview locale={locale} labels={dict.homepageFleet} />
       
       <WhyChooseUs labels={dict.homepageWhyChoose} />
       

@@ -99,6 +99,7 @@ export default {
     rating: "متوسط التقييم",
     categories: { "Corporate Client": "عميل من الشركات", "Frequent Traveler": "مسافر دائم" },
   },
+  homepageFleet: { heading: "أسطولنا", subtitle: "مركبات استثنائية. راحة بلا تنازل.", mostPopular: "الأكثر شعبية", viewDetails: "عرض التفاصيل", exploreAll: "استكشف أسطولنا" },
   switcher: {
     label: "اللغة",
   },

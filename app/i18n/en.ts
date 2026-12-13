@@ -94,4 +94,5 @@ export default {
     rating: "Average Rating",
     categories: { "Corporate Client": "Corporate Client", "Frequent Traveler": "Frequent Traveler" },
   },
+  homepageFleet: { heading: "Our Fleet", subtitle: "Exceptional vehicles. Uncompromising comfort.", mostPopular: "Most Popular", viewDetails: "View Details", exploreAll: "Explore Our Fleet" },
 }

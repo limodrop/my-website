@@ -94,4 +94,5 @@ export default {
     rating: "Calificación promedio",
     categories: { "Corporate Client": "Cliente corporativo", "Frequent Traveler": "Viajero frecuente" },
   },
+  homepageFleet: { heading: "Nuestra flota", subtitle: "Vehículos excepcionales. Comodidad sin concesiones.", mostPopular: "Más popular", viewDetails: "Ver detalles", exploreAll: "Explorar nuestra flota" },
 }

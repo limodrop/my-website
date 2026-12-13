@@ -94,4 +94,5 @@ export default {
     rating: "Note moyenne",
     categories: { "Corporate Client": "Client professionnel", "Frequent Traveler": "Voyageur fréquent" },
   },
+  homepageFleet: { heading: "Notre flotte", subtitle: "Des véhicules exceptionnels. Un confort sans compromis.", mostPopular: "Le plus populaire", viewDetails: "Voir les détails", exploreAll: "Découvrir notre flotte" },
 }
