@@ -22,7 +22,7 @@ export default async function LangHome({
     <>
       <StaticHero />
       
-      <ClarityBlock />
+      <ClarityBlock labels={dict.homepageExperience} />
       
       <EnhancedServices locale={locale} labels={dict.homepageServices} />
       

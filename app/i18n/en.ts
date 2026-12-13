@@ -63,4 +63,13 @@ export default {
       { title: "Special Events", description: "Elegant transportation for weddings, proms, and special occasions." },
     ],
   },
+  homepageExperience: {
+    heading: "The Oregon Town Car Experience",
+    subtitle: "Designed for comfort, reliability, and peace of mind.",
+    cards: {
+      tailored: { title: "Tailored Transportation", items: ["Airport transportation", "Corporate travel", "Wine tours", "Special events"] },
+      standard: { title: "The Luxury Standard", items: ["Fixed pricing", "Immaculate vehicles", "Professional chauffeurs", "On-time guarantee"] },
+      booking: { title: "Effortless Booking", steps: ["Choose Service", "Select Vehicle", "Confirm Instantly"], cta: "Book Your Ride" },
+    },
+  },
 }

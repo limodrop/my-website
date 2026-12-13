@@ -63,4 +63,13 @@ export default {
       { title: "Événements spéciaux", description: "Transport élégant pour mariages, bals et occasions spéciales." },
     ],
   },
+  homepageExperience: {
+    heading: "L'expérience Oregon Town Car",
+    subtitle: "Conçu pour le confort, la fiabilité et la tranquillité d'esprit.",
+    cards: {
+      tailored: { title: "Transport sur mesure", items: ["Transport aéroportuaire", "Transport d'affaires", "Circuits des vignobles", "Événements spéciaux"] },
+      standard: { title: "Le standard du luxe", items: ["Tarifs fixes", "Véhicules impeccables", "Chauffeurs professionnels", "Garantie de ponctualité"] },
+      booking: { title: "Réservation facile", steps: ["Choisir le service", "Sélectionner le véhicule", "Confirmer instantanément"], cta: "Réserver votre trajet" },
+    },
+  },
 }
