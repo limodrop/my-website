@@ -48,4 +48,19 @@ export default {
     expandQuestion: "Expandir pregunta",
     collapseQuestion: "Contraer pregunta",
   },
+  homepageServices: {
+    heading: "Nuestros servicios",
+    subtitle: "Transporte de lujo adaptado a cada ocasión.",
+    learnMore: "Más información",
+    exploreAll: "Explorar todos los servicios",
+    services: [
+      { title: "Transporte al aeropuerto", description: "Servicio confiable de recogida y traslado al aeropuerto" },
+      { title: "Transporte de aviación privada", description: "Servicio de chófer a FBO, terminales privadas y aeropuertos ejecutivos." },
+      { title: "Viajes corporativos", description: "Transporte profesional para reuniones y eventos de negocios" },
+      { title: "Chófer por horas", description: "Servicio flexible por horas para reuniones, tours y eventos" },
+      { title: "Tours de vinos", description: "Tours de lujo por los viñedos de Oregón" },
+      { title: "Servicio de llegada VIP", description: "Recibimiento, asistencia guiada y recogida de lujo" },
+      { title: "Eventos especiales", description: "Transporte elegante para bodas, graduaciones y ocasiones especiales." },
+    ],
+  },
 }

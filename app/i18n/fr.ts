@@ -48,4 +48,19 @@ export default {
     expandQuestion: "Développer la question",
     collapseQuestion: "Réduire la question",
   },
+  homepageServices: {
+    heading: "Nos services",
+    subtitle: "Un transport de luxe adapté à chaque occasion.",
+    learnMore: "En savoir plus",
+    exploreAll: "Découvrir tous les services",
+    services: [
+      { title: "Transport aéroportuaire", description: "Service fiable de prise en charge et de transfert à l'aéroport" },
+      { title: "Transport aérien privé", description: "Service de chauffeur vers les FBO, terminaux privés et aéroports exécutifs." },
+      { title: "Transport d'affaires", description: "Transport professionnel pour réunions et événements d'affaires" },
+      { title: "Chauffeur à l'heure", description: "Service flexible à l'heure pour réunions, visites et événements" },
+      { title: "Circuits des vignobles", description: "Circuits de luxe dans les vignobles de l'Oregon" },
+      { title: "Service d'arrivée VIP", description: "Accueil, assistance guidée et prise en charge de luxe" },
+      { title: "Événements spéciaux", description: "Transport élégant pour mariages, bals et occasions spéciales." },
+    ],
+  },
 }

@@ -24,7 +24,7 @@ export default async function LangHome({
       
       <ClarityBlock />
       
-      <EnhancedServices locale={locale} />
+      <EnhancedServices locale={locale} labels={dict.homepageServices} />
       
       <FleetPreview locale={locale} />
       

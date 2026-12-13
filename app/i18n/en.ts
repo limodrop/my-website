@@ -48,4 +48,19 @@ export default {
     expandQuestion: "Expand question",
     collapseQuestion: "Collapse question",
   },
+  homepageServices: {
+    heading: "Our Services",
+    subtitle: "Luxury transportation tailored to every occasion.",
+    learnMore: "Learn More",
+    exploreAll: "Explore All Services",
+    services: [
+      { title: "Airport Transportation", description: "Reliable airport pickup and drop-off service" },
+      { title: "Private Aviation Transportation", description: "Chauffeur service to FBOs, private terminals, and executive airports." },
+      { title: "Corporate Travel", description: "Professional transportation for business meetings and events" },
+      { title: "Hourly Chauffeur", description: "Flexible by-the-hour service for meetings, tours, and events" },
+      { title: "Wine Tours", description: "Luxury wine tasting tours across Oregon vineyards" },
+      { title: "VIP Arrival Service", description: "Meet & greet, guided arrivals, luxury pickup" },
+      { title: "Special Events", description: "Elegant transportation for weddings, proms, and special occasions." },
+    ],
+  },
 }
