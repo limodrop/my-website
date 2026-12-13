@@ -5,9 +5,19 @@ import { SmartImage } from "@/app/components/SmartImage";
 import { Icons } from "@/app/components/Icons";
 import { QuoteModal } from "@/app/components/QuoteModal";
 import { LIMODROP_URLS } from "@/lib/config/limodrop";
+import { Locale } from "@/lib/i18n/types";
 
-export function StaticHero() {
+const widgetClickLabels: Record<Locale, string> = {
+  en: "Click to open secure booking",
+  es: "Haz clic para abrir la reserva segura",
+  fr: "Cliquez pour ouvrir la réservation sécurisée",
+  zh: "点击打开安全预订页面",
+  ar: "انقر لفتح صفحة الحجز الآمنة",
+};
+
+export function StaticHero({ locale }: { locale: Locale }) {
   const [quoteModalOpen, setQuoteModalOpen] = useState(false);
+  const widgetClickLabel = widgetClickLabels[locale];
 
   return (
     <>
@@ -16,10 +26,10 @@ export function StaticHero() {
         <div className="bg-white rounded-xl sm:rounded-2xl shadow-sm border border-[#E7DED0] overflow-hidden max-w-7xl mx-auto">
           
           {/* Mobile: Stacked Layout | Desktop: 2-Column Grid */}
-          <div className="lg:grid lg:grid-cols-2 lg:gap-0">
+          <div className="lg:grid lg:grid-cols-[55fr_45fr] lg:gap-0">
             
             {/* Left Column - Text Content */}
-            <div className="px-5 sm:px-8 lg:px-10 pt-6 sm:pt-8 pb-5 sm:pb-6 lg:py-8 flex flex-col justify-center bg-[#F7F6F2]">
+            <div className="px-5 sm:px-8 lg:px-8 pt-6 sm:pt-8 pb-5 sm:pb-6 lg:py-8 flex flex-col justify-center bg-[#F7F6F2]">
               <div className="mb-3 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#20558A]">
                 <span className="h-px w-8 bg-[#D2BB91]" aria-hidden="true" />
                 <span>Private chauffeur service</span>
@@ -33,19 +43,26 @@ export function StaticHero() {
                 Premium airport transfers, corporate travel, and private chauffeur service
               </p>
 
-              <div className="mb-4 overflow-hidden rounded-xl border border-[#E7DED0] bg-white shadow-sm">
-                <iframe
-                  src={LIMODROP_URLS.BOOKING_URL}
-                  title="Oregon Town Car luxury booking"
-                  className="block h-[720px] min-h-[680px] w-full border-0 sm:h-[760px]"
-                  loading="eager"
-                  allow="payment; clipboard-write"
-                  referrerPolicy="strict-origin-when-cross-origin"
+              <a
+                href={LIMODROP_URLS.BOOKING_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={widgetClickLabel}
+                className="group relative mb-4 block aspect-[3/2] overflow-hidden rounded-xl border border-[#E7DED0] bg-[#F7F6F2] shadow-sm transition-shadow hover:shadow-md focus:outline-none focus:ring-2 focus:ring-[#20558A] focus:ring-offset-2"
+              >
+                <SmartImage
+                  src="/images/hero/limodrop-booking-widget.webp"
+                  alt="Empty Oregon Town Car LimoDrop booking form"
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 55vw"
+                  className="absolute inset-0 h-full w-full object-contain p-2 transition-transform duration-300 group-hover:scale-[1.01] sm:p-4"
+                  placeholder="empty"
                 />
-                <div className="border-t border-[#E7DED0] px-4 py-2 text-center text-xs text-[var(--textMuted)]">
-                  <a href={LIMODROP_URLS.BOOKING_URL} className="font-semibold text-[#20558A] underline underline-offset-2 hover:text-[#101F30] focus:outline-none focus:ring-2 focus:ring-[#20558A]">Open the booking portal directly</a>
-                </div>
-              </div>
+                <span className="absolute bottom-3 left-1/2 -translate-x-1/2 rounded-full bg-[#101F30]/90 px-3 py-1.5 text-center text-xs font-semibold text-white shadow-sm sm:bottom-4 sm:px-4">
+                  {widgetClickLabel}
+                </span>
+              </a>
 
               <div className="mb-4 flex flex-wrap gap-3">
                 <button onClick={() => setQuoteModalOpen(true)} className="inline-flex items-center gap-2 rounded-md border border-[#20558A] px-4 py-2 text-sm font-semibold text-[#20558A] transition-colors hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#20558A] focus:ring-offset-2">
@@ -76,8 +93,8 @@ export function StaticHero() {
             </div>
 
             {/* Right Column - Image */}
-            <div className="relative w-full lg:h-full">
-              <div className="relative w-full aspect-[16/9] sm:aspect-[21/9] lg:aspect-auto lg:h-full overflow-hidden">
+            <div className="relative flex w-full items-center justify-center bg-[#F7F6F2] lg:h-full">
+              <div className="relative aspect-[3/2] w-full overflow-hidden">
                 <SmartImage
                   src="/images/hero/chauffeur-service.jpg"
                   alt="Luxury chauffeur vehicle in Portland, Oregon"

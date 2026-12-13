@@ -20,7 +20,7 @@ export default async function LangHome({
 
   return (
     <>
-      <StaticHero />
+      <StaticHero locale={locale} />
       
       <ClarityBlock labels={dict.homepageExperience} />
       
